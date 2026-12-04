@@ -2,6 +2,15 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [2.0.48](https://github.com/wittdennis/ansible-role-kubernetes-hcloud/compare/a3e8b8e1d4abaeef5c40f38940e0345248c1c93c..2.0.48) - 2026-12-04
+#### Bug Fixes
+- (**deps**) update dependency hetznercloud/csi-driver to v2.25.0 - ([c25a691](https://github.com/wittdennis/ansible-role-kubernetes-hcloud/commit/c25a6918b6446e47af67e791f346927ee7b4e352)) - wittdennis-renovate[bot]
+#### Continuous Integration
+- (**deps**) update wittdennis/pipelines action to v2.0.77 - ([e422c87](https://github.com/wittdennis/ansible-role-kubernetes-hcloud/commit/e422c8703d372529af4a89b210096b7aff4bcad5)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.76 - ([a3e8b8e](https://github.com/wittdennis/ansible-role-kubernetes-hcloud/commit/a3e8b8e1d4abaeef5c40f38940e0345248c1c93c)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [2.0.47](https://github.com/wittdennis/ansible-role-kubernetes-hcloud/compare/b01ef7c621558863cdc5919c09ae99e07dd6b2f9..2.0.47) - 2026-11-25
 #### Bug Fixes
 - (**deps**) update dependency hetznercloud/csi-driver to v2.24.3 - ([9c0e6b8](https://github.com/wittdennis/ansible-role-kubernetes-hcloud/commit/9c0e6b8aee9d87c2ac232cd5486af94a7fe70b93)) - wittdennis-renovate[bot]
